@@ -1,0 +1,124 @@
+{
+ "questions": [
+  {
+   "id": "A1",
+   "law": "ÁFA",
+   "question": "Milyen alapvető feltételek mellett hozhatnak létre adóalanyok csoportos adóalanyiságot?",
+   "gold_answer": "A csoportos adóalanyiságot olyan adóalanyok hozhatják létre, akiknek gazdasági célú letelepedési helyük belföldön van, ennek hiányában lakóhelyük vagy szokásos tartózkodási helyük van belföldön, és együttesen kapcsolt vállalkozások."
+  },
+  {
+   "id": "A2",
+   "law": "ÁFA",
+   "question": "Mi történik a tagok egymás közötti kapcsolataiban, és miben különbözik ettől a harmadik felekkel fennálló kapcsolatuk?",
+   "gold_answer": "A tagok egymás közötti, belső kapcsolataiban a tevékenységük a törvény szerinti gazdasági tevékenységként megszűnik, és főszabály szerint önálló adóalanyiságuk is megszűnik. Harmadik felekkel szemben viszont a csoport egyetlen adóalanyként jár el, és a jogok és kötelezettségek a csoport tagjaihoz együttesen kapcsolódnak."
+  },
+  {
+   "id": "A3",
+   "law": "ÁFA",
+   "question": "Mi szükséges ahhoz, hogy a csoportos adóalanyiság létrejöjjön?",
+   "gold_answer": "Szükséges az állami adóhatóság engedélye, valamint valamennyi leendő tag közös, kifejezett és egybehangzó írásos kérelme. Ha van kívül maradó, de egyébként jogosult adóalany, annak hozzájáruló nyilatkozata is szükséges."
+  },
+  {
+   "id": "A4",
+   "law": "ÁFA",
+   "question": "Kérelmezheti-e a csoportos adóalanyiságot az az adóalany, aki már másik csoport tagja?",
+   "gold_answer": "Nem. Nem kérelmezheti az, aki már másik csoportos adóalanyiság tagja, illetve az sem, aki másik csoport létrehozására irányuló kérelmet már benyújtott és annak elbírálása még nem zárult le végleges döntéssel."
+  },
+  {
+   "id": "A5",
+   "law": "ÁFA",
+   "question": "Mi történik, ha a csoport képviselője megszűnik ebben a minőségében, és 15 napon belül nem jelölnek ki új képviselőt?",
+   "gold_answer": "A tagoknak 15 napon belül új képviselőt kell kijelölniük és bejelenteniük. Ha ezt elmulasztják, az állami adó- és vámhatóság a legnagyobb adóteljesítménnyel rendelkező tagot jelöli ki képviselőnek."
+  },
+  {
+   "id": "A6",
+   "law": "ÁFA",
+   "question": "Milyen felelősség terheli a csoport tagjait a csoport kötelezettségeiért?",
+   "gold_answer": "A tagokat egyetemleges felelősség terheli a törvényben meghatározott kötelezettségek teljesítéséért, ideértve a csoportos adóalanyiság időszakában fennálló kötelezettségeket és a megszegésükhöz kapcsolódó jogkövetkezményeket is."
+  },
+  {
+   "id": "A7",
+   "law": "ÁFA",
+   "question": "Hogyan csatlakozhat egy kívül maradó vagy egy újonnan létrejött jogosult adóalany a már működő csoporthoz?",
+   "gold_answer": "Kifejezett írásos csatlakozási kérelmet kell benyújtania, a csatlakozás pedig az állami adóhatóság engedélyével jön létre. Szükséges valamennyi meglévő tag közös, kifejezett és egybehangzó beleegyező nyilatkozata, valamint az adott csatlakozóra előírt további feltételek teljesítése."
+  },
+  {
+   "id": "A8",
+   "law": "ÁFA",
+   "question": "Ha a csatlakozási kérelemben konkrét időpontot jelölnek meg, mikor jöhet létre legkorábban a csatlakozás?",
+   "gold_answer": "A kérelemben megjelölt időpontban, de legkorábban az állami adó- és vámhatóság csatlakozást engedélyező döntésének véglegessé válásakor."
+  },
+  {
+   "id": "A9",
+   "law": "ÁFA",
+   "question": "Milyen feltételekkel válhat ki egy tag a csoportos adóalanyiságból?",
+   "gold_answer": "A kiválni kívánó tagnak kifejezett írásos kérelmet kell benyújtania. Szükséges az állami adóhatóság engedélye és valamennyi többi tag közös, kifejezett és egybehangzó beleegyező nyilatkozata; a kiváló tagnak a kiválás utáni, kívül maradó adóalanyként rá vonatkozó kötelezettségeket is vállalnia kell."
+  },
+  {
+   "id": "A10",
+   "law": "ÁFA",
+   "question": "Mi történik a csoportos adóalanyisággal, ha valamelyik tagra már nem teljesülnek a csoport létrehozásához szükséges alapfeltételek?",
+   "gold_answer": "Az állami adóhatóság visszavonja a csoportos adóalanyiság engedélyét. A csoportos adóalanyiság az engedély visszavonásával, a törvényben meghatározott időpontban megszűnik."
+  },
+  {
+   "id": "S1",
+   "law": "SZJA",
+   "question": "Mikor kell megszerzettnek tekinteni az ingatlan átruházásából származó jövedelmet?",
+   "gold_answer": "Azon a napon, amikor az átruházásról szóló érvényes szerződést, okiratot, bírósági vagy hatósági határozatot benyújtják az ingatlanügyi hatósághoz."
+  },
+  {
+   "id": "S2",
+   "law": "SZJA",
+   "question": "Miben tér el az ingatlan-nyilvántartásba bejegyzésre nem kötelezett vagyoni értékű jog átruházásából származó jövedelem megszerzésének időpontja az ingatlan átruházásáétól?",
+   "gold_answer": "Ingatlan átruházásánál a jövedelemszerzés időpontja az ingatlanügyi hatósághoz történő benyújtás napja. Ingatlan-nyilvántartásba bejegyzésre nem kötelezett vagyoni értékű jognál a szerződés keltezésének napja."
+  },
+  {
+   "id": "S3",
+   "law": "SZJA",
+   "question": "Örökléssel megszerzett ingatlan esetén mely nap számít a szerzés időpontjának?",
+   "gold_answer": "Az örökség megnyíltának napja."
+  },
+  {
+   "id": "S4",
+   "law": "SZJA",
+   "question": "Mi minősülhet ingatlan vagy vagyoni értékű jog átruházásából származó bevételnek?",
+   "gold_answer": "Minden olyan bevétel, amelyet a magánszemély az átruházásra tekintettel megszerez. Ide tartozhat különösen az eladási ár, csere esetén a kapott dolog jövedelemszerzés időpontjára megállapított szokásos piaci értéke, valamint nem pénzbeli hozzájárulás esetén az okiratban meghatározott érték."
+  },
+  {
+   "id": "S5",
+   "law": "SZJA",
+   "question": "A kapott ellenérték minden része az ingatlanátruházásból származó bevétel részének számít?",
+   "gold_answer": "Nem. Nem része az ingatlanátruházásból származó bevételnek az ellenérték azon része, amely az ingatlan vagy vagyoni értékű jog szerződéskötéskor ismert szokásos piaci értékét meghaladja és egyéb jövedelemnek minősül."
+  },
+  {
+   "id": "S6",
+   "law": "SZJA",
+   "question": "Milyen fő igazolt költségeket lehet levonni az ingatlan vagy vagyoni értékű jog átruházásából származó bevételből?",
+   "gold_answer": "Levonható a megszerzésre fordított összeg és az ezzel összefüggő más kiadás, az értéknövelő beruházás, valamint a bevétel megfelelő részére jutó, átruházással kapcsolatos kiadás. Nem vonható le újra olyan költség, amelyet a magánszemély más tevékenység bevételével szemben már elszámolt."
+  },
+  {
+   "id": "S7",
+   "law": "SZJA",
+   "question": "Hogyan kell meghatározni a számított összeget, ha a megszerzésre fordított összeg a törvényben meghatározott módon nem állapítható meg?",
+   "gold_answer": "A bevételt annak 75 százalékával kell csökkenteni, vagyis a bevétel 25 százaléka marad számított összegként. Ilyenkor más kiadás költségként nem vonható le."
+  },
+  {
+   "id": "S8",
+   "law": "SZJA",
+   "question": "A szerzés óta eltelt idő függvényében a számított összeg mekkora része minősül jövedelemnek?",
+   "gold_answer": "A megszerzés évében és az azt követő évben 100%, a második követő évben 90%, a harmadik követő évben 60%, a negyedik követő évben 30%, az ötödik és minden további évben 0%."
+  },
+  {
+   "id": "S9",
+   "law": "SZJA",
+   "question": "Egy magánszemély 2022-ben 40 millió forintért vásárolt egy ingatlant, 5 millió forint igazolt értéknövelő beruházást végzett rajta, majd 2025-ben 70 millió forintért eladta, és az értékesítéssel kapcsolatban 1 millió forint igazolt költsége volt. Feltételezve, hogy ezek a költségek levonhatók és korábban nem számolta el őket, mekkora a számított összeg és ebből mennyi minősül jövedelemnek?",
+   "gold_answer": "A számított összeg 70 - 40 - 5 - 1 = 24 millió forint. 2025 a 2022-es szerzést követő harmadik év, ezért ennek 60 százaléka minősül jövedelemnek: 14,4 millió forint."
+  },
+  {
+   "id": "S10",
+   "law": "SZJA",
+   "question": "Kell-e jövedelmet megállapítani, ha az ingatlan átruházásából megszerzett teljes bevételt az adózó a törvényben meghatározott adósságrendezési eljárás alapján teljes egészében tartozásai megfizetésére fordítja?",
+   "gold_answer": "Nem. Ha a teljes bevételt a törvényben meghatározott adósságrendezési megállapodás, bírósági adósságrendezési egyezség vagy adósságtörlesztési határozat alapján teljes egészében tartozások megfizetésére fordítja, nem kell jövedelmet megállapítani."
+  }
+ ]
+}

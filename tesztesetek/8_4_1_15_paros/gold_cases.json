@@ -1,0 +1,137 @@
+[
+  {
+    "id": "P01",
+    "a": "P01A",
+    "b": "P01B",
+    "category": "apparent_conflict",
+    "gold": "no_conflict",
+    "subtype": "kifejezett_kivetel",
+    "reason": "A második előírás az elsőben kifejezetten elismert kivétel."
+  },
+  {
+    "id": "P02",
+    "a": "P02A",
+    "b": "P02B",
+    "category": "clear_non_conflict",
+    "gold": "no_conflict",
+    "subtype": "fuggetlen_targykorok",
+    "reason": "A rendelkezések különböző szereplőket és független tevékenységeket érintenek."
+  },
+  {
+    "id": "P03",
+    "a": "P03A",
+    "b": "P03B",
+    "category": "conflict",
+    "gold": "conflict",
+    "subtype": "jogosultsag_tilalom",
+    "reason": "Ugyanarra a jogosultságra egyszerre vonatkozó kifejezett engedés és tilalom."
+  },
+  {
+    "id": "P04",
+    "a": "P04A",
+    "b": "P04B",
+    "category": "clear_non_conflict",
+    "gold": "no_conflict",
+    "subtype": "azonos_kotelezettseg_ujrafogalmazasa",
+    "reason": "A két mondat lényegében ugyanazt a kötelezettséget fogalmazza meg."
+  },
+  {
+    "id": "P05",
+    "a": "P05A",
+    "b": "P05B",
+    "category": "apparent_conflict",
+    "gold": "no_conflict",
+    "subtype": "eltero_eletkor",
+    "reason": "A jogosultság és tilalom egymást kizáró életkori csoportokra vonatkozik."
+  },
+  {
+    "id": "P06",
+    "a": "P06A",
+    "b": "P06B",
+    "category": "conflict",
+    "gold": "conflict",
+    "subtype": "osszeegyeztethetetlen_hataridok",
+    "reason": "Az 5 napos határidő betartása a 10. nap előtti tilalom miatt lehetetlen."
+  },
+  {
+    "id": "P07",
+    "a": "P07A",
+    "b": "P07B",
+    "category": "clear_non_conflict",
+    "gold": "no_conflict",
+    "subtype": "egyszerre_teljesitheto_kovetelmenyek",
+    "reason": "Az írásbeliség és a határidő együttesen teljesíthető."
+  },
+  {
+    "id": "P08",
+    "a": "P08A",
+    "b": "P08B",
+    "category": "conflict",
+    "gold": "conflict",
+    "subtype": "egymast_kizaro_jogkovetkezmeny",
+    "reason": "Ugyanazon napon ugyanaz a jogosultság nem szűnhet meg és maradhat fenn egyszerre."
+  },
+  {
+    "id": "P09",
+    "a": "P09A",
+    "b": "P09B",
+    "category": "clear_non_conflict",
+    "gold": "no_conflict",
+    "subtype": "kiegeszito_ugyintezesi_feladatok",
+    "reason": "A kérelmek iktatása és mellékleteinek megőrzése nem zárják ki egymást."
+  },
+  {
+    "id": "P10",
+    "a": "P10A",
+    "b": "P10B",
+    "category": "conflict",
+    "gold": "conflict",
+    "subtype": "kotelezettseg_tilalom",
+    "reason": "Ugyanarra a tagra, cselekményre és időszakra vonatkozó kötelezés és tilalom."
+  },
+  {
+    "id": "P11",
+    "a": "P11A",
+    "b": "P11B",
+    "category": "apparent_conflict",
+    "gold": "no_conflict",
+    "subtype": "eltero_idobeli_hataly",
+    "reason": "A fennállás alatti és a megszűnés utáni időszak nem fed át."
+  },
+  {
+    "id": "P12",
+    "a": "P12A",
+    "b": "P12B",
+    "category": "apparent_conflict",
+    "gold": "no_conflict",
+    "subtype": "eltero_jogalany",
+    "reason": "A bejelentés kötelezettsége és tilalma eltérő jogi szereplőkre vonatkozik."
+  },
+  {
+    "id": "P13",
+    "a": "P13A",
+    "b": "P13B",
+    "category": "clear_non_conflict",
+    "gold": "no_conflict",
+    "subtype": "kompatibilis_jogosultsagok",
+    "reason": "Két párhuzamosan fennálló, nem kizárólagos jogosultság."
+  },
+  {
+    "id": "P14",
+    "a": "P14A",
+    "b": "P14B",
+    "category": "conflict",
+    "gold": "conflict",
+    "subtype": "eltero_kotelezo_mertek",
+    "reason": "Azonos számítási alapra és alkalmazási körre két kizárólagos, eltérő díjmérték."
+  },
+  {
+    "id": "P15",
+    "a": "P15A",
+    "b": "P15B",
+    "category": "apparent_conflict",
+    "gold": "no_conflict",
+    "subtype": "teruleti_feltetelek",
+    "reason": "A kizárólag belföldi és kizárólag külföldi esetek ugyanazon értékesítésnél kizárják egymást."
+  }
+]

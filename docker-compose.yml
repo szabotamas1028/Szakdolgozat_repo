@@ -1,0 +1,15 @@
+# Neo4j a gráfok tárolásához; mindkét rendszer innen olvas.
+
+# A jelszót a .env fájl NEO4J_PASSWORD sora adja (ugyanazt olvassa a Python-kód is).
+services:
+  neo4j:
+    image: neo4j:5-community
+    ports:
+      - "7474:7474"   # böngésző: http://localhost:7474
+      - "7687:7687"   
+    environment:
+      NEO4J_AUTH: neo4j/${NEO4J_PASSWORD:?Add meg a NEO4J_PASSWORD-ot a .env fájlban}
+    volumes:
+      - neo4j_data:/data
+volumes:
+  neo4j_data:

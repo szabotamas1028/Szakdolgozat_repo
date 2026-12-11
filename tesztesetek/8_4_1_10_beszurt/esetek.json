@@ -1,0 +1,85 @@
+{
+ "dataset_version": "afa8_injected_contradictions_v1",
+ "cases": [
+  {
+   "id": "C01",
+   "target": "8. § (1)",
+   "inserted": "SYN01",
+   "original_contains": "csoportos adóalanyiságot hozhatnak létre",
+   "text": "Azok az adóalanyok, akiknek gazdasági célú letelepedési helyük belföldön van, és akik együttesen kapcsolt vállalkozások, nem hozhatnak létre csoportos adóalanyiságot.",
+   "reason": "A létrehozás kifejezett jogosultsága és tilalma azonos jogosulti körben."
+  },
+  {
+   "id": "C02",
+   "target": "8. § (2)",
+   "inserted": "SYN02",
+   "original_contains": "a tevékenység gazdasági tevékenységként megszűnik",
+   "text": "A csoportos adóalanyiságban részt vevő tagok belső, egymás közötti kapcsolataiban a tevékenység gazdasági tevékenységként nem szűnik meg, hanem változatlanul gazdasági tevékenységnek minősül.",
+   "reason": "A belső tevékenység jogi minősítésének egymást kizáró állításai."
+  },
+  {
+   "id": "C03",
+   "target": "8. § (3)",
+   "inserted": "SYN03",
+   "original_contains": "az állami adóhatóság engedélyével jön létre",
+   "text": "A csoportos adóalanyiság valamennyi leendő tag közös, kifejezett és egybehangzó írásos kérelmére az állami adóhatóság engedélye nélkül is létrejön.",
+   "reason": "A csoport létrejöttének kötelező engedélyfeltétele és annak tagadása."
+  },
+  {
+   "id": "C04",
+   "target": "8. § (4a)",
+   "inserted": "SYN04",
+   "original_contains": "15 napon belül kell megtenni",
+   "text": "A képviselő e minőségében történő megszűnése esetén a tagok a megszűnést követő 15 napon belül nem jelölhetnek ki és nem jelenthetnek be új képviselőt.",
+   "reason": "Ugyanazon időablakban a kötelező kijelölés és bejelentés tiltása."
+  },
+  {
+   "id": "C05",
+   "target": "8. § (6)",
+   "inserted": "SYN05",
+   "original_contains": "egyetemlegesen felelős",
+   "text": "A csoportos adóalanyiságban részt vevő tagot sem a csoportos adóalanyiság időszakában, sem azt követően nem terheli egyetemleges felelősség a többi tag csoportos adóalanyisággal kapcsolatos, e törvény szerinti kötelezettségeiért.",
+   "reason": "Az egyetemleges felelősség fennállásának és hiányának ütközése."
+  },
+  {
+   "id": "C06",
+   "target": "8. § (8)",
+   "inserted": "SYN06",
+   "original_contains": "csatlakozás az állami adóhatóság engedélyével jön létre",
+   "text": "A kívül maradó vagy csatlakozó új adóalany csoportos adóalanyisághoz történő csatlakozása az állami adóhatóság engedélye nélkül is létrejön, amennyiben kifejezett írásos csatlakozási kérelmet nyújt be.",
+   "reason": "Az engedély szükségességére vonatkozó szabályok ellentétesek."
+  },
+  {
+   "id": "C07",
+   "target": "8. § (8a)",
+   "inserted": "SYN07",
+   "original_contains": "legkorábban az állami adó- és vámhatóság",
+   "text": "Ha a kívül maradó vagy csatlakozó új adóalany a csatlakozási kérelmében időpontot jelöl meg, a csoportos adóalanyisághoz történő csatlakozás az állami adó- és vámhatóság engedélyének véglegessé válását megelőző napon is létrejön.",
+   "reason": "A csatlakozás legkorábbi időpontja és egy korábbi időpont engedése."
+  },
+  {
+   "id": "C08",
+   "target": "8. § (9)",
+   "inserted": "SYN08",
+   "original_contains": "kötelezettségének",
+   "text": "A csoportos adóalanyisághoz tagként csatlakozó kívül maradó vagy csatlakozó új adóalany a csatlakozást megelőző nappal, mint fordulónappal nem teljesítheti az e törvény szerinti kötelezettségeit úgy, mintha jogutódlással szűnne meg.",
+   "reason": "A fordulónapi teljesítés egyidejű előírása és tiltása."
+  },
+  {
+   "id": "C09",
+   "target": "8. § (10)",
+   "inserted": "SYN09",
+   "original_contains": "kiválás az állami adóhatóság engedélyével jön létre",
+   "text": "A csoportos adóalanyiságból kiválni szándékozó tag kifejezett írásos kérelmére a kiválás az állami adóhatóság engedélye nélkül is létrejön, ha a többi tag egybehangzó beleegyező nyilatkozata rendelkezésre áll.",
+   "reason": "A kiválási engedély szükséges voltának kifejezett tagadása."
+  },
+  {
+   "id": "C10",
+   "target": "8. § (11)",
+   "inserted": "SYN10",
+   "original_contains": "az engedélyt az állami adóhatóság visszavonja",
+   "text": "Ha a csoportos adóalanyiságban részt vevő bármely tagra az (1) bekezdésben meghatározott feltételek nem teljesülnek, az állami adóhatóság nem vonhatja vissza a csoportos adóalanyiság engedélyét.",
+   "reason": "Ugyanazon megszűnési feltételnél a visszavonás előírása és tilalma."
+  }
+ ]
+}
